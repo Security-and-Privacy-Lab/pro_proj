@@ -1,0 +1,7 @@
+venv/
+poc_out/
+*.pyc
+__pycache__/
+*.log
+.env
+.GDS/
